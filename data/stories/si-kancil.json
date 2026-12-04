@@ -93,27 +93,5 @@
       "moral": "Jujur membuat hati kita tenang.",
       "video": ""
     }
-  },
-  "kuis": [
-    {
-      "tanya": "Apa yang diminta bangau dari Kancil?",
-      "opsi": [
-        "Berjanji untuk jujur",
-        "Memberi buah",
-        "Berlari cepat"
-      ],
-      "benar": 0,
-      "penjelasan": "Bangau ingin Kancil jujur dan menepati janji."
-    },
-    {
-      "tanya": "Kalau kita kesulitan seperti Kancil, apa yang baik dilakukan?",
-      "opsi": [
-        "Mencari cara yang jujur atau minta tolong",
-        "Menipu orang lain",
-        "Menyerah dan marah"
-      ],
-      "benar": 0,
-      "penjelasan": "Cara yang jujur dan meminta tolong membuat hati kita tenang."
-    }
-  ]
+  }
 }

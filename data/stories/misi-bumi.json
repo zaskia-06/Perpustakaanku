@@ -94,27 +94,5 @@
       "moral": "Boleh salah. Yang penting kita mau memperbaiki.",
       "video": ""
     }
-  },
-  "kuis": [
-    {
-      "tanya": "Apa gunanya memilah sampah?",
-      "opsi": [
-        "Sampah bisa didaur ulang",
-        "Sampah jadi lebih berat",
-        "Sampah hilang sendiri"
-      ],
-      "benar": 0,
-      "penjelasan": "Plastik dan kertas yang dipilah bisa didaur ulang menjadi barang baru."
-    },
-    {
-      "tanya": "Cara apa yang menghemat air?",
-      "opsi": [
-        "Menampung air hujan",
-        "Membiarkan keran menyala",
-        "Mandi lama sekali"
-      ],
-      "benar": 0,
-      "penjelasan": "Air hujan bisa dipakai untuk menyiram tanaman, jadi air bersih tidak terbuang."
-    }
-  ]
+  }
 }

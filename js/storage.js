@@ -1,5 +1,5 @@
 const KEY = 'pustaka-cerita-v1';
-const DEF = { settings: { narasi: 1, musik: 0.4, efek: 0.8, ukuran: 'normal', tema: 'terang' }, progress: {}, models: {}, kuis: {} };
+const DEF = { settings: { narasi: 1, musik: 0.4, efek: 0.8, ukuran: 'normal', tema: 'terang' }, progress: {}, models: {} };
 
 export function load() {
   try {

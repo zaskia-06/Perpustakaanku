@@ -94,27 +94,5 @@
       "moral": "Setiap pilihan membawa cerita. Coba pilihan lain, yuk!",
       "video": ""
     }
-  },
-  "kuis": [
-    {
-      "tanya": "Kenapa Kiko berbagi bekal dengan kura-kura?",
-      "opsi": [
-        "Supaya kura-kura tidak kelaparan dan mereka bisa bersahabat",
-        "Supaya bekalnya cepat habis",
-        "Karena disuruh orang lain"
-      ],
-      "benar": 0,
-      "penjelasan": "Berbagi membuat orang lain senang dan kita punya sahabat."
-    },
-    {
-      "tanya": "Kenapa kita boleh mencoba pilihan lain di cerita ini?",
-      "opsi": [
-        "Setiap pilihan membawa ending yang berbeda",
-        "Supaya ceritanya cepat selesai",
-        "Karena ceritanya rusak"
-      ],
-      "benar": 0,
-      "penjelasan": "Setiap pilihan mengubah jalan cerita, jadi coba semuanya!"
-    }
-  ]
+  }
 }

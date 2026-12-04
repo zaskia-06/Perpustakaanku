@@ -1,4 +1,4 @@
-const CACHE = 'pustaka-v5';
+const CACHE = 'pustaka-v6';
 const SHELL = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/storage.js', 'js/audio.js',
   'data/library.json', 'data/stories/hutan-ajaib.json', 'data/stories/si-kancil.json', 'data/stories/misi-bumi.json', 'assets/icon.svg'];
 
