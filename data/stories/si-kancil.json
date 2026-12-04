@@ -1,0 +1,119 @@
+{
+  "id": "si-kancil",
+  "judul": "Si Kancil dan Sungai Buaya",
+  "startScene": "k1",
+  "warna": "#FFE3B3",
+  "music": "",
+  "scenes": {
+    "k1": {
+      "emoji": "🦌☀️",
+      "text": "Si Kancil haus sekali. Ia ingin menyeberangi sungai, tetapi sungai itu penuh buaya.",
+      "model3d": {
+        "nama": "Hewan Hutan",
+        "src": "https://modelviewer.dev/shared-assets/models/Horse.glb"
+      },
+      "next": "k2"
+    },
+    "k2": {
+      "emoji": "🐊🌊🐊",
+      "warna": "#BFE6FF",
+      "text": "Buaya-buaya mengintip dari air. Apa yang akan Kancil lakukan?",
+      "choices": [
+        {
+          "label": "🤥 Menipu buaya agar berbaris",
+          "goto": "k3a"
+        },
+        {
+          "label": "🐦 Minta tolong burung bangau",
+          "goto": "k3b"
+        }
+      ]
+    },
+    "k3a": {
+      "emoji": "🐊🐊🐊",
+      "text": "Kancil berkata, \"Raja akan membagi daging! Berbarislah!\" Buaya-buaya pun berbaris di sungai.",
+      "choices": [
+        {
+          "label": "🏃 Melompat di punggung buaya",
+          "goto": "e1"
+        },
+        {
+          "label": "😟 Berhenti, hatinya tidak enak",
+          "goto": "k4"
+        }
+      ]
+    },
+    "k3b": {
+      "emoji": "🦩🤝",
+      "warna": "#FFD6E0",
+      "text": "Bangau mau membantu, tetapi ia meminta Kancil berjanji untuk jujur.",
+      "choices": [
+        {
+          "label": "🤞 Berjanji dan menepatinya",
+          "goto": "e2"
+        },
+        {
+          "label": "😅 Berjanji, tapi tidak niat",
+          "goto": "k4"
+        }
+      ]
+    },
+    "k4": {
+      "emoji": "🤔💭",
+      "text": "Kancil duduk dan berpikir. Ternyata menipu tidak membuat hatinya tenang.",
+      "next": "e3"
+    },
+    "e1": {
+      "type": "ending",
+      "endingId": "e1",
+      "emoji": "🦌💨",
+      "warna": "#FFE9A8",
+      "title": "Seberang yang Sepi",
+      "text": "Kancil sampai di seberang, tetapi buaya-buaya marah dan tak mau lagi percaya padanya.",
+      "moral": "Pintar itu bagus. Menipu membuat orang berhenti percaya.",
+      "video": ""
+    },
+    "e2": {
+      "type": "ending",
+      "endingId": "e2",
+      "emoji": "🦩🦌",
+      "warna": "#FFD6E0",
+      "title": "Sahabat Bangau",
+      "text": "Bangau membawa Kancil terbang melintasi sungai. Mereka jadi sahabat.",
+      "moral": "Menepati janji membuat orang lain percaya.",
+      "video": ""
+    },
+    "e3": {
+      "type": "ending",
+      "endingId": "e3",
+      "emoji": "🌿😌",
+      "warna": "#E6E0FF",
+      "title": "Hati yang Tenang",
+      "text": "Kancil minta maaf dan mencari jalan lain. Malam itu ia tidur dengan tenang.",
+      "moral": "Jujur membuat hati kita tenang.",
+      "video": ""
+    }
+  },
+  "kuis": [
+    {
+      "tanya": "Apa yang diminta bangau dari Kancil?",
+      "opsi": [
+        "Berjanji untuk jujur",
+        "Memberi buah",
+        "Berlari cepat"
+      ],
+      "benar": 0,
+      "penjelasan": "Bangau ingin Kancil jujur dan menepati janji."
+    },
+    {
+      "tanya": "Kalau kita kesulitan seperti Kancil, apa yang baik dilakukan?",
+      "opsi": [
+        "Mencari cara yang jujur atau minta tolong",
+        "Menipu orang lain",
+        "Menyerah dan marah"
+      ],
+      "benar": 0,
+      "penjelasan": "Cara yang jujur dan meminta tolong membuat hati kita tenang."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "hutan-ajaib",
+  "judul": "Petualangan di Hutan Ajaib",
+  "startScene": "s1",
+  "warna": "#BDF2D0",
+  "music": "",
+  "scenes": {
+    "s1": {
+      "emoji": "🧒🗺️",
+      "text": "Suatu pagi, Kiko menemukan peta tua di bawah pohon besar.",
+      "next": "s2"
+    },
+    "s2": {
+      "emoji": "🌲🛤️🌊",
+      "warna": "#FFE9A8",
+      "text": "Di peta ada dua jalan. Kiko harus memilih!",
+      "model3d": {
+        "nama": "Benda Ajaib",
+        "src": "https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+      },
+      "choices": [
+        {
+          "label": "🌊 Ikuti jalan sungai",
+          "goto": "s3a"
+        },
+        {
+          "label": "🕳️ Masuk ke gua gelap",
+          "goto": "s3b"
+        }
+      ]
+    },
+    "s3a": {
+      "emoji": "🐢🌊",
+      "warna": "#BFE6FF",
+      "text": "Di tepi sungai, Kiko bertemu kura-kura yang kelaparan. Kiko membawa satu bekal.",
+      "choices": [
+        {
+          "label": "🍙 Bagi bekal dengan kura-kura",
+          "goto": "e1"
+        },
+        {
+          "label": "😋 Makan sendiri saja",
+          "goto": "s4"
+        }
+      ]
+    },
+    "s3b": {
+      "emoji": "🕳️🦇",
+      "warna": "#D9CCFF",
+      "text": "Gua itu gelap sekali. Terdengar suara kepak sayap di atas kepala Kiko.",
+      "choices": [
+        {
+          "label": "✨ Panggil kunang-kunang",
+          "goto": "e2"
+        },
+        {
+          "label": "🏃 Lari keluar gua",
+          "goto": "s4"
+        }
+      ]
+    },
+    "s4": {
+      "emoji": "🏡🍽️",
+      "text": "Kiko pulang dan makan malam bersama keluarga. Ia merasa ada yang kurang.",
+      "next": "e3"
+    },
+    "e1": {
+      "type": "ending",
+      "endingId": "e1",
+      "emoji": "🐢🤝🧒",
+      "warna": "#FFD6E0",
+      "title": "Sahabat Baru",
+      "text": "Kura-kura memberi Kiko sebuah kerang ajaib. Kini mereka bersahabat!",
+      "moral": "Berbagi membuat kita punya banyak sahabat.",
+      "video": ""
+    },
+    "e2": {
+      "type": "ending",
+      "endingId": "e2",
+      "emoji": "✨🕳️✨",
+      "warna": "#FFF3B0",
+      "title": "Cahaya di Dalam Gua",
+      "text": "Kunang-kunang menerangi gua dan menunjukkan harta karun berkilau.",
+      "moral": "Tenang dan berani membuat jalan terlihat.",
+      "video": ""
+    },
+    "e3": {
+      "type": "ending",
+      "endingId": "e3",
+      "emoji": "🌙🏡",
+      "warna": "#E6E0FF",
+      "title": "Pulang dengan Cerita",
+      "text": "Kiko tidur nyenyak sambil bermimpi tentang petualangan berikutnya.",
+      "moral": "Setiap pilihan membawa cerita. Coba pilihan lain, yuk!",
+      "video": ""
+    }
+  },
+  "kuis": [
+    {
+      "tanya": "Kenapa Kiko berbagi bekal dengan kura-kura?",
+      "opsi": [
+        "Supaya kura-kura tidak kelaparan dan mereka bisa bersahabat",
+        "Supaya bekalnya cepat habis",
+        "Karena disuruh orang lain"
+      ],
+      "benar": 0,
+      "penjelasan": "Berbagi membuat orang lain senang dan kita punya sahabat."
+    },
+    {
+      "tanya": "Kenapa kita boleh mencoba pilihan lain di cerita ini?",
+      "opsi": [
+        "Setiap pilihan membawa ending yang berbeda",
+        "Supaya ceritanya cepat selesai",
+        "Karena ceritanya rusak"
+      ],
+      "benar": 0,
+      "penjelasan": "Setiap pilihan mengubah jalan cerita, jadi coba semuanya!"
+    }
+  ]
+}

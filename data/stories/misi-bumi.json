@@ -1,0 +1,120 @@
+{
+  "id": "misi-bumi",
+  "judul": "Misi Menyelamatkan Bumi",
+  "startScene": "b1",
+  "warna": "#C6F0E0",
+  "music": "",
+  "scenes": {
+    "b1": {
+      "emoji": "🤖🌍",
+      "text": "Bumi kepanasan! Robot Bibi mendatangi Rani dan meminta bantuannya.",
+      "model3d": {
+        "nama": "Robot Bibi",
+        "src": "https://modelviewer.dev/shared-assets/models/RobotExpressive.glb"
+      },
+      "next": "b2"
+    },
+    "b2": {
+      "emoji": "🏖️🏭",
+      "warna": "#FFE9A8",
+      "text": "Di pantai ada sampah menumpuk, dan di dekatnya ada tanah kosong yang gersang.",
+      "choices": [
+        {
+          "label": "🧹 Bersihkan pantai bersama teman",
+          "goto": "b3a"
+        },
+        {
+          "label": "🌱 Ajak warga menanam pohon",
+          "goto": "b3b"
+        }
+      ]
+    },
+    "b3a": {
+      "emoji": "🧒🧹♻️",
+      "warna": "#BFE6FF",
+      "text": "Teman-teman datang membawa karung. Ada plastik, kertas, dan kaleng.",
+      "choices": [
+        {
+          "label": "♻️ Pilah sampah sesuai jenisnya",
+          "goto": "e1"
+        },
+        {
+          "label": "🗑️ Buang semuanya jadi satu",
+          "goto": "b4"
+        }
+      ]
+    },
+    "b3b": {
+      "emoji": "🌱🏜️",
+      "warna": "#FFD6E0",
+      "text": "Warga membawa bibit pohon, tetapi tanahnya sangat kering.",
+      "choices": [
+        {
+          "label": "🌧️ Pakai air hujan untuk menyiram",
+          "goto": "e2"
+        },
+        {
+          "label": "🚿 Pakai air keran terus-menerus",
+          "goto": "b4"
+        }
+      ]
+    },
+    "b4": {
+      "emoji": "🤖💡",
+      "text": "Bibi berkata, \"Tidak apa-apa. Kesalahan bisa diperbaiki. Ayo coba cara yang lebih baik!\"",
+      "next": "e3"
+    },
+    "e1": {
+      "type": "ending",
+      "endingId": "e1",
+      "emoji": "🏖️✨",
+      "warna": "#BFE6FF",
+      "title": "Pantai Bersih",
+      "text": "Sampah dipilah dan didaur ulang. Penyu kembali bermain di pantai.",
+      "moral": "Memilah sampah membantu Bumi tetap sehat.",
+      "video": ""
+    },
+    "e2": {
+      "type": "ending",
+      "endingId": "e2",
+      "emoji": "🌳🌳🌳",
+      "warna": "#BDF2D0",
+      "title": "Hutan Kecil",
+      "text": "Pohon-pohon tumbuh subur tanpa memboroskan air. Udara jadi sejuk.",
+      "moral": "Hemat air dan menanam pohon membuat Bumi lebih sejuk.",
+      "video": ""
+    },
+    "e3": {
+      "type": "ending",
+      "endingId": "e3",
+      "emoji": "🤖🧒💪",
+      "warna": "#E6E0FF",
+      "title": "Belajar dari Kesalahan",
+      "text": "Rani dan Bibi mencoba lagi dengan cara yang lebih baik, dan berhasil.",
+      "moral": "Boleh salah. Yang penting kita mau memperbaiki.",
+      "video": ""
+    }
+  },
+  "kuis": [
+    {
+      "tanya": "Apa gunanya memilah sampah?",
+      "opsi": [
+        "Sampah bisa didaur ulang",
+        "Sampah jadi lebih berat",
+        "Sampah hilang sendiri"
+      ],
+      "benar": 0,
+      "penjelasan": "Plastik dan kertas yang dipilah bisa didaur ulang menjadi barang baru."
+    },
+    {
+      "tanya": "Cara apa yang menghemat air?",
+      "opsi": [
+        "Menampung air hujan",
+        "Membiarkan keran menyala",
+        "Mandi lama sekali"
+      ],
+      "benar": 0,
+      "penjelasan": "Air hujan bisa dipakai untuk menyiram tanaman, jadi air bersih tidak terbuang."
+    }
+  ]
+}

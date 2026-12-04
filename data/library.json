@@ -1,0 +1,11 @@
+[
+  { "id": "hutan-ajaib", "judul": "Petualangan di Hutan Ajaib", "kategori": "Petualangan", "usia": "6-9", "emoji": "🌳", "warna": "#BDF2D0", "jumlahEnding": 3,
+    "sinopsis": "Kiko menemukan peta tua di bawah pohon. Ke mana ia akan melangkah, dan siapa yang akan ia temui?",
+    "nilai": "Berbagi, keberanian, dan memahami bahwa setiap pilihan punya akibat." },
+  { "id": "si-kancil", "judul": "Si Kancil dan Sungai Buaya", "kategori": "Dongeng", "usia": "6-9", "emoji": "🦌", "warna": "#FFE3B3", "jumlahEnding": 3,
+    "sinopsis": "Kancil haus dan ingin menyeberangi sungai penuh buaya. Akankah ia memakai tipu daya atau cara yang jujur?",
+    "nilai": "Kejujuran, menepati janji, dan berpikir sebelum bertindak." },
+  { "id": "misi-bumi", "judul": "Misi Menyelamatkan Bumi", "kategori": "Sains", "usia": "8-12", "emoji": "🌍", "warna": "#C6F0E0", "jumlahEnding": 3,
+    "sinopsis": "Robot Bibi meminta Rani membantu Bumi yang kepanasan. Pilihan kecil apa yang bisa membuat perubahan besar?",
+    "nilai": "Peduli lingkungan, memilah sampah, hemat air, dan belajar dari kesalahan." }
+]
